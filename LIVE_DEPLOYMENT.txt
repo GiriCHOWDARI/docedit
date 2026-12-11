@@ -1,0 +1,12 @@
+Live product URL (test here):
+https://docedit-app-50048821584.development.catalystappsail.in
+
+Seeded test accounts (no password -- pick one from the user switcher, top-right):
+- alice@docedit.test
+- bob@docedit.test
+- priya@docedit.test
+
+Deployed on Zoho Catalyst AppSail (Python 3.13 managed runtime).
+To test sharing: log in as one seeded user, create/open a document, click "Share",
+enter another seeded user's email, then switch users (top-right) to see it appear
+under "Shared with you".
